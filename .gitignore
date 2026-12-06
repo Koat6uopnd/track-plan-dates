@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Keep task data outside the reusable skill. These patterns are a backstop.
+plan-state.json
+previous-plan.json
+artifact-manifest.json
+private/
+downloads/
+output/
+outputs/

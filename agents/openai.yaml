@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Date Tracker"
+  short_description: "Track approved dates, revisions, and delivered files"
+  default_prompt: "Use $track-plan-dates to keep my latest approved dates and all planning documents consistent."

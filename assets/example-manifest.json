@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "plan_id": "fictional-family-visit",
+  "plan_revision": 2,
+  "plan_sha256": "08137ddc8947237de9efe553a6e87839d3b2c9c7a4f2d82977da4ce7dbf8486f",
+  "artifacts": [
+    {
+      "id": "fictional-itinerary",
+      "path": "example-itinerary.md",
+      "sha256": "e02bac05bffc93172ad88f81cccb1addcd424c39ab038e8739439b4b51e1b598",
+      "plan_revision": 2,
+      "bindings": [
+        {
+          "event": "home_departure",
+          "pattern": "Depart China:\\s*(\\d{4}-\\d{2}-\\d{2})",
+          "format": "iso"
+        },
+        {
+          "event": "return_flight_departure",
+          "pattern": "Depart United States:\\s*(\\d{4}-\\d{2}-\\d{2})",
+          "format": "iso"
+        },
+        {
+          "event": "home_arrival",
+          "pattern": "Arrive China:\\s*(\\d{4}-\\d{2}-\\d{2})",
+          "format": "iso"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "plan_id": "fictional-family-visit",
+  "revision": 2,
+  "updated_at": "2030-02-01T10:00:00+08:00",
+  "events": {
+    "home_departure": {
+      "label": "Depart China",
+      "date": "2030-06-03",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "source": "Fictional user decision: leave China June 3."
+    },
+    "return_flight_departure": {
+      "label": "Depart United States",
+      "date": "2030-06-16",
+      "time": null,
+      "timezone": "America/Los_Angeles",
+      "status": "approved",
+      "source": "Fictional user decision: fly from the United States June 16; flight not booked."
+    },
+    "home_arrival": {
+      "label": "Arrive China",
+      "date": "2030-06-17",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "source": "Fictional user decision: arrive in China June 17; itinerary remains tentative."
+    }
+  },
+  "constraints": [
+    {
+      "id": "maximum-days-away",
+      "kind": "inclusive_calendar_days",
+      "start_event": "home_departure",
+      "end_event": "home_arrival",
+      "timezone": "Asia/Shanghai",
+      "maximum": 15
+    }
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "source": "Fictional initial plan: June 1 departure, June 13 return flight, June 14 arrival home.",
+      "changes": []
+    },
+    {
+      "revision": 2,
+      "source": "Fictional explicit revised decision: June 3 departure, June 16 return flight, June 17 arrival home.",
+      "changes": [
+        {"event": "home_departure", "field": "date", "from": "2030-06-01", "to": "2030-06-03"},
+        {"event": "return_flight_departure", "field": "date", "from": "2030-06-13", "to": "2030-06-16"},
+        {"event": "home_arrival", "field": "date", "from": "2030-06-14", "to": "2030-06-17"}
+      ]
+    }
+  ]
+}
